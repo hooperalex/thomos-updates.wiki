@@ -6,6 +6,14 @@ ThomOS began as a paternity-leave project. Jack and Jill share a voice-first Lin
 
 ![ThomOS changing shape as a beach trip comes together](https://raw.githubusercontent.com/hooperalex/thomos-updates/v28/demo/thomos.gif)
 
+## Latest app · v28
+
+- Build a layout by combining a title, fields, text, captions and read-only checkboxes. ThomOS handles the colour, movement and spacing.
+- Start with an email, note, packing list or reading card in the editor. Download just the layout, without your sample values.
+- Ask an agent to find and display a template. The same screen works through the native app and a local MCP server. Text-only clients get a readable fallback.
+
+[USB image and instructions · v28](https://github.com/hooperalex/thomos-updates/wiki/Portable-USB) · [Full release notes](https://github.com/hooperalex/thomos-updates/releases/tag/v28)
+
 ## Where would you like to start?
 
 | I want to… | Open |

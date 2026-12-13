@@ -21,3 +21,5 @@ GitHub issues and pull requests are public. Use invented examples. Leave out chi
 ## Share a reusable screen
 
 Start in the [screen editor](https://hooperalex.github.io/thomos-updates/create.html). Submit the downloaded JSON under templates with an invented example and explain when an agent should use it. Run the [template checks](https://github.com/hooperalex/thomos-updates/wiki/Templates-and-MCP) before submitting. To change the runtime, use the [code explorer](https://hooperalex.github.io/thomos-updates/code.html) and [developer checks](https://github.com/hooperalex/thomos-updates/wiki/Verification).
+
+[How documentation follows a release](https://github.com/hooperalex/thomos-updates/blob/v28/guide/Releases.md)
