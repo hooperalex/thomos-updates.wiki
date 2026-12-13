@@ -1,0 +1,1 @@
+[Try ThomOS](https://hooperalex.github.io/thomos-updates/) · [Latest release](https://github.com/hooperalex/thomos-updates/releases/latest) · [Report a problem](https://github.com/hooperalex/thomos-updates/issues/new/choose)
