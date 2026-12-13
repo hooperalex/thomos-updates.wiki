@@ -10,3 +10,4 @@
 - [Source reference](https://github.com/hooperalex/thomos-updates/wiki/Source-reference)
 - [Verification](https://github.com/hooperalex/thomos-updates/wiki/Verification)
 - [Contributing](https://github.com/hooperalex/thomos-updates/wiki/Contributing)
+- [Publishing docs](https://github.com/hooperalex/thomos-updates/wiki/Publishing-docs)
